@@ -17,7 +17,7 @@ LED control using HC-SR04 ultrasonic sensor and ESP32 (Embedded C).
 ![Output](output.png)
 
 ## Simulation
-Wokwi link: //wokwi.com/projects/438059503311005697
+Wokwi link:https://wokwi.com/projects/438059503311005697
 
 ## How to run
 1. Open the Wokwi link above.
